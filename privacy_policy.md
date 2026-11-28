@@ -1,6 +1,9 @@
 # Privacy Policy
 
-**Bot name:** 大福#1811 (Discord ID: 820960088629444609) **Effective date:** November 29, 2026 **Last updated:** November 29, 2026 **Contact:** iza\_34 (Discord)
+**Bot name:** 大福#1811 (Discord ID: 820960088629444609)
+**Effective date:** November 29, 2026
+**Last updated:** November 29, 2026
+**Contact:** iza\_34 (Discord)
 
 ## 1. Introduction
 
