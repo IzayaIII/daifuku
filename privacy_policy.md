@@ -89,7 +89,7 @@ We do not share stored data with third parties. The only disclosures that occur 
 
 ## 9. Data Security
 
-We take reasonable measures to protect stored data, including limiting storage to a small set of fields, keeping the retention window very short (100 messages), and restricting access to the save files to the Bot's operator. However, no method of storage or transmission is completely secure, and we cannot guarantee absolute security.
+We take reasonable measures to protect stored data, including limiting storage to a small set of fields, keeping the retention window very short (100 messages), encrypting the save files at rest using AES-based symmetric encryption with the encryption key stored separately from the data, and restricting access to the save files to the Bot's operator. However, no method of storage or transmission is completely secure, and we cannot guarantee absolute security.
 
 ## 10. Your Rights and Choices
 
